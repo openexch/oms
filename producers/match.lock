@@ -6,4 +6,4 @@
 # single producers.lock, the two producers' bump PRs could not be merged
 # independently. Git needs an unchanged line between two hunks to merge them, so
 # landing one bump turned the other DIRTY every single time (2026-08-12).
-422ec30079c76b36d4f3d19709ad8a368880f4cb
+41e3bce6c90e284fdf0f68192e50cf0c0ea9df14
