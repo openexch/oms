@@ -1,5 +1,7 @@
 # Order Management System
 
+> **Retired (December 2026).** This repository is no longer maintained. Order management now lives inside the core cluster ([openexch/core](https://github.com/openexch/core)): order lifecycle, risk and holds run next to the ledger. There is no compatibility path from this service to the current engines. The code stays here, read-only, for reference.
+
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://openjdk.org/projects/jdk/21/)
 [![gRPC](https://img.shields.io/badge/gRPC-1.62.2-green.svg)](https://grpc.io/)
